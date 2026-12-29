@@ -26,7 +26,7 @@ Book details: [https://alwell.github.io/Book_details/adl](https://alwell.github.
 ## Ask the Dhamma Books
 One question, sixteen books on the Buddha’s teachings. Get an answer drawn only from them, with every passage it rests on shown beside it.
 
-For full functionality, the user needs to be logged into a Claude.ai account. These are free; log in or create an account from the link box at the top right. More information: [https://alwell.github.io/askthebooks](https://alwell.github.io/askthebooks)
+For full functionality, the user needs to be logged into a Claude.ai account. These are free; log in or create an account from the link box at the top right. [More information](https://alwell.github.io/Book_details/askthebooks)
 
 [https://claude.ai/artifact/9KHBzY8m3uTPDRD7NYU4gr](https://claude.ai/artifact/9KHBzY8m3uTPDRD7NYU4gr)
 
