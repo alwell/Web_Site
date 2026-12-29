@@ -24,7 +24,9 @@ Book details: [https://alwell.github.io/Book_details/adl](https://alwell.github.
 - Dhamma Now 2, author Sarah Procter Abbott. Published 31st August 2025. Book details: [https://alwell.github.io/Book_details/dn2](https://alwell.github.io/Book_details/dn2). Video explainer: [https://youtu.be/hmpqXEwcDgs?si=tW0XJAatK1BucB5W](https://youtu.be/hmpqXEwcDgs?si=tW0XJAatK1BucB5W)
 
 ## Ask the Dhamma books
+One question, sixteen books on the Buddha’s teachings. Get an answer drawn only from them, with every passage it rests on shown beside it.
 
+For full functionality, the user needs to be logged into a Claude.ai account. These are free; log in or create an account from the link box at the top right.
 
 [https://claude.ai/artifact/9KHBzY8m3uTPDRD7NYU4gr](https://claude.ai/artifact/9KHBzY8m3uTPDRD7NYU4gr)
 
