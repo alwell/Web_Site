@@ -1,4 +1,4 @@
-## What are the advantages of being able to have specific Dhamma books for search rather than the general internet?
+## What are the advantages of searching specific Dhamma books rather than the general internet?
 
 The main advantage is that you know exactly where every answer comes from. A general internet search mixes many traditions, teachers and opinions, often without saying which is which.
 
